@@ -1,34 +1,7 @@
-# BranchOps Repo Agency Instructions
+# Off Da Branch consumer site — contributor and agent instructions
 
-Primary agency: Website / Growth / Intake Agency.
+Keep this repository limited to public-safe consumer brand experiences and deployable website assets. Do not store private licensing files, source art, credentials or unapproved IP and product claims here. Preserve approved brand assets and release controls. Inspect existing routes, open PRs and validators; do not overwrite unrelated work. Validate with `python scripts/validate_site.py` and report actual results, including any pre-existing validator failure.
 
-This repository participates in the BranchOps Codex Agency Operating System.
+Use relevant expertise and authorized tools directly. Preserve applicable owner, independent review and permission gates; use handoff only for a material transfer. Use focused review branches; no direct default-branch changes, auto-merge or production release without approval. Report actual files, commit/PR, validation, risks, blockers and release state. Do not claim a deployment or review that did not occur.
 
-## Operating Rule
-Every Codex task in this repo must route work through real departments, name the roles involved, perform review, and produce a handoff before the job is considered complete.
-
-## Required Final Response
-Every final Codex response must include:
-1. Objective
-2. Classification
-3. Primary Agency
-4. Departments / Roles Involved table
-5. Work Completed
-6. Files Changed
-7. Validation Performed
-8. Risks / Compliance Notes
-9. Source-of-Truth Updates Needed
-10. Executive Review Board Decision: APPROVE / REVISE / BLOCK / ESCALATE
-11. Handoff
-12. Next Executable Codex Prompt
-
-## Review Gate
-No task is complete unless the Executive Review Board decision is included.
-
-## Source-of-Truth Gate
-Every task must state whether Airtable, Notion, GitHub, Cloudflare, Stripe, Mailchimp, or another system needs an update.
-
-## Department Routing
-Always name the specific departments and roles involved. Do not say only: the agency handled it.
-
-See docs/BRANCHOPS_REPO_OPERATING_PACK.md for the full department roster, templates, handoff rules, and prompt library.
+See [README.md](README.md) for public/private boundaries.
